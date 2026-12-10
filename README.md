@@ -1,19 +1,70 @@
+\<!-- Header -->
+
+\<div align="center">
+
+\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=180&section=header&text=In-Context%20Learning&fontSize=38&fontColor=ffffff&animation=fadeIn&fontAlignY=35](https://capsule-render.vercel.app/api?type=waving\&color=0:0F2027,50:203A43,100:2C5364\&height=180\&section=header\&text=In-Context%20Learning\&fontSize=38\&fontColor=ffffff\&animation=fadeIn\&fontAlignY=35)" width="100%"/>
+
 # Hi, I'm Guangyang Pang 👋
 
-I am interested in Large Language Models (LLMs), particularly In-Context Learning (ICL).
+### Researcher in Large Language Models
 
-My research focuses on understanding how demonstrations influence model predictions and developing effective, training-free methods to improve in-context learning performance.
+\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1000&color=2F80ED&center=true&vCenter=true&width=650&lines=In-Context+Learning;LLM+Inference-Time+Optimization;Training-Free+Demonstration+Selection](https://readme-typing-svg.demolab.com?font=Fira+Code\&size=18\&pause=1000\&color=2F80ED\&center=true\&vCenter=true\&width=650\&lines=In-Context+Learning;LLM+Inference-Time+Optimization;Training-Free+Demonstration+Selection)" />
 
-## 🔬 Research Interests
+\<p>   \<img src="[https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&style=flat-square&color=blue](https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME\&style=flat-square\&color=blue)" alt="Profile Views"/> \</p>
 
-- **In-Context Learning (ICL)** — Understanding the mechanisms of in-context learning and how demonstrations influence model behavior.
-- **Demonstration Selection** — Developing effective example selection and ranking strategies to improve ICL performance.
-- **Token-level Analysis** — Exploring token-level predictive signals, information contribution, and demonstration utility.
-- **LLM Memory** — Exploring long-term memory representation, retrieval, and adaptive memory updating.
+\</div>
 
-## 🛠️ Technical Stack
+---
 
-- **Languages:** Python, C++
-- **Deep Learning:** PyTorch, Hugging Face Transformers
-- **LLMs:** Llama, Qwen, GPT
-- **Research:** In-Context Learning, LLM Inference, Training-free Optimization
+## 🔬 About Me
+
+I am interested in **Large Language Models (LLMs)**, with a particular focus on **In-Context Learning (ICL)**.
+
+My research aims to understand how demonstrations influence LLM predictions and to develop effective, training-free approaches for improving in-context learning.
+
+
+## 🧠 Research Interests
+
+- **In-Context Learning (ICL):** Understanding the mechanisms of in-context learning and how contextual demonstrations shape model behavior.
+- **Demonstration Selection:** Developing effective demonstration selection and ranking strategies for few-shot learning.
+- **LLM Memory** Exploring long-term memory representation, retrieval, and adaptive memory updating.
+
+
+## 🛠️ Tech Stack
+
+\<div align="center">
+
+\<img src="[https://skillicons.dev/icons?i=python,pytorch,git,linux,vscode&theme=light](https://skillicons.dev/icons?i=python,pytorch,git,linux,vscode\&theme=light)" />
+
+\</div>
+
+**Frameworks & Tools**
+
+\<p align="center">
+&#x20; \<img src="[https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square\&logo=pytorch\&logoColor=white)"/>
+&#x20; \<img src="[https://img.shields.io/badge/HuggingFace-FFD21E?style=flat-square&logo=huggingface&logoColor=black](https://img.shields.io/badge/HuggingFace-FFD21E?style=flat-square\&logo=huggingface\&logoColor=black)"/>
+&#x20; \<img src="[https://img.shields.io/badge/Transformers-FFB000?style=flat-square](https://img.shields.io/badge/Transformers-FFB000?style=flat-square)"/>
+&#x20; \<img src="[https://img.shields.io/badge/LLM-Research-blue?style=flat-square](https://img.shields.io/badge/LLM-Research-blue?style=flat-square)"/>
+\</p>
+
+## 📊 GitHub Statistics
+
+\<div align="center">
+
+\<img height="165" src="[https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=transparent&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME\&show_icons=true\&theme=transparent\&hide_border=true\&rank_icon=github)" />
+
+\<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=transparent&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME\&layout=compact\&theme=transparent\&hide_border=true)" />
+
+\<img width="70%" src="[https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&theme=transparent&hide_border=true](https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME\&theme=transparent\&hide_border=true)" />
+
+\</div>
+
+---
+
+\<div align="center">
+
+**Understanding and Improving In-Context Learning in Large Language Models.**
+
+\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=100&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:0F2027,50:203A43,100:2C5364\&height=100\&section=footer)" width="100%"/>
+
+\</div>
