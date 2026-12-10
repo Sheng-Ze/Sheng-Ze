@@ -8,9 +8,9 @@
 
 ### Researcher in Large Language Models
 
-\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1000&color=2F80ED&center=true&vCenter=true&width=650&lines=In-Context+Learning;LLM+Inference-Time+Optimization;Training-Free+Demonstration+Selection](https://readme-typing-svg.demolab.com?font=Fira+Code\&size=18\&pause=1000\&color=2F80ED\&center=true\&vCenter=true\&width=650\&lines=In-Context+Learning;LLM+Inference-Time+Optimization;Training-Free+Demonstration+Selection)" />
+\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1000&color=2F80ED&center=true&vCenter=true&width=650&lines=In-Context+Learning;Demonstration+Selection;Token-level+Utility+Estimation;Training-Free+LLM+Optimization](https://readme-typing-svg.demolab.com?font=Fira+Code\&size=18\&pause=1000\&color=2F80ED\&center=true\&vCenter=true\&width=650\&lines=In-Context+Learning;Demonstration+Selection;Token-level+Utility+Estimation;Training-Free+LLM+Optimization)" />
 
-\<p>   \<img src="[https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&style=flat-square&color=blue](https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME\&style=flat-square\&color=blue)" alt="Profile Views"/> \</p>
+\<p>   \<img src="[https://komarev.com/ghpvc/?username=Sheng-Ze&style=flat-square&color=blue](https://komarev.com/ghpvc/?username=Sheng-Ze\&style=flat-square\&color=blue)" alt="Profile Views"/> \</p>
 
 \</div>
 
@@ -20,15 +20,35 @@
 
 I am interested in **Large Language Models (LLMs)**, with a particular focus on **In-Context Learning (ICL)**.
 
-My research aims to understand how demonstrations influence LLM predictions and to develop effective, training-free approaches for improving in-context learning.
+My research aims to understand how demonstrations influence LLM predictions and develop effective, training-free approaches to improve in-context learning.
 
+I am particularly interested in token-level utility estimation, demonstration selection, and inference-time optimization without modifying model parameters.
 
 ## 🧠 Research Interests
 
-- **In-Context Learning (ICL):** Understanding the mechanisms of in-context learning and how contextual demonstrations shape model behavior.
-- **Demonstration Selection:** Developing effective demonstration selection and ranking strategies for few-shot learning.
-- **LLM Memory** Exploring long-term memory representation, retrieval, and adaptive memory updating.
+- **In-Context Learning:** Understanding how contextual demonstrations influence model predictions and behavior.
+- **Demonstration Selection:** Developing effective example selection and ranking strategies for few-shot learning.
+- **Token-level Analysis:** Investigating token-level predictive support, contribution, and utility estimation.
+- **Context Construction:** Exploring effective context organization and demonstration composition.
+- **Inference-time Optimization:** Improving LLM performance through training-free methods without additional model training.
 
+## 🚀 Research Projects
+
+### 1. TECov — Token-level Demonstration Selection
+
+A training-free framework for few-shot demonstration selection from a token-level perspective.
+
+- Factual Predictive Support
+- Signed Token-Effect Coverage
+- Greedy Marginal-Gain-Based Selection
+
+### 2. RAA — Response-Aligned Utility
+
+Exploring response-aligned utility signals for improving demonstration ranking and selection.
+
+- Response-aligned utility estimation
+- Demonstration ranking
+- Evaluation across classification and generation tasks
 
 ## 🛠️ Tech Stack
 
@@ -51,11 +71,13 @@ My research aims to understand how demonstrations influence LLM predictions and 
 
 \<div align="center">
 
-\<img height="165" src="[https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=transparent&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME\&show_icons=true\&theme=transparent\&hide_border=true\&rank_icon=github)" />
+\<img height="165" src="[https://github-readme-stats.vercel.app/api?username=Sheng-Ze&show_icons=true&theme=transparent&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=Sheng-Ze\&show_icons=true\&theme=transparent\&hide_border=true\&rank_icon=github)" />
 
-\<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=transparent&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME\&layout=compact\&theme=transparent\&hide_border=true)" />
+\<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Sheng-Ze&layout=compact&theme=transparent&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=Sheng-Ze\&layout=compact\&theme=transparent\&hide_border=true)" />
 
-\<img width="70%" src="[https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&theme=transparent&hide_border=true](https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME\&theme=transparent\&hide_border=true)" />
+\<br/>
+
+\<img width="70%" src="[https://streak-stats.demolab.com?user=Sheng-Ze&theme=transparent&hide_border=true](https://streak-stats.demolab.com?user=Sheng-Ze\&theme=transparent\&hide_border=true)" />
 
 \</div>
 
