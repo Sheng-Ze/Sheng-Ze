@@ -1,14 +1,13 @@
-
 <!-- Header -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=180&section=header&text=In-Context%20Learning&fontSize=38&fontColor=ffffff&animation=fadeIn&fontAlignY=35" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=180&section=header&text=Large%20Language%20Models&fontSize=38&fontColor=ffffff&animation=fadeIn&fontAlignY=35" width="100%"/>
 
 # Hi, I'm Guangyang Pang 👋
 
 ### Researcher in Large Language Models
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1000&color=2F80ED&center=true&vCenter=true&width=650&lines=In-Context+Learning;Demonstration+Selection;Token-level+Utility+Estimation;Training-Free+LLM+Optimization" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1000&color=2F80ED&center=true&vCenter=true&width=650&lines=Demonstration+Selection;LLM+Memory+Systems;Context+Compression;Inference-Time+Optimization" />
 
 <p>
 <img src="https://komarev.com/ghpvc/?username=Sheng-Ze&style=flat-square&color=blue" alt="Profile Views"/>
@@ -20,37 +19,40 @@
 
 ## 🔬 About Me
 
-I am interested in **Large Language Models (LLMs)**, with a particular focus on **In-Context Learning (ICL)**.
+I am interested in **Large Language Models (LLMs)**, particularly in improving their inference capabilities through effective context utilization and optimization.
 
-My research aims to understand how demonstrations influence LLM predictions and develop effective, training-free approaches to improve in-context learning.
+My research focuses on three directions: **Demonstration Selection, LLM Memory, and Context Compression**.
 
-I am particularly interested in token-level utility estimation, demonstration selection, and inference-time optimization without modifying model parameters.
+I aim to develop efficient and training-free approaches to improve how LLMs select, maintain, and utilize contextual information.
 
 ## 🧠 Research Interests
 
-- **In-Context Learning:** Understanding how contextual demonstrations influence model predictions and behavior.
-- **Demonstration Selection:** Developing effective example selection and ranking strategies for few-shot learning.
-- **Token-level Analysis:** Investigating token-level predictive support, contribution, and utility estimation.
-- **Context Construction:** Exploring effective context organization and demonstration composition.
-- **Inference-time Optimization:** Improving LLM performance through training-free methods without additional model training.
+### 1. Demonstration Selection
 
-## 🚀 Research Projects
+Investigating how to select and organize effective demonstrations for In-Context Learning (ICL).
 
-### 1. TECov — Token-level Demonstration Selection
+- Demonstration Utility Estimation
+- Token-level Predictive Analysis
+- Few-shot Example Selection and Ranking
+- Training-free ICL Optimization
 
-A training-free framework for few-shot demonstration selection from a token-level perspective.
+### 2. LLM Memory
 
-- Factual Predictive Support
-- Signed Token-Effect Coverage
-- Greedy Marginal-Gain-Based Selection
+Exploring how LLMs can maintain, retrieve, and update long-term user information.
 
-### 2. RAA — Response-Aligned Utility
+- Long-term Personalized Memory
+- Memory Representation and Organization
+- Memory Retrieval and Updating
+- Memory Evaluation and Decision-oriented Adaptation
 
-Exploring response-aligned utility signals for improving demonstration ranking and selection.
+### 3. Context Compression
 
-- Response-aligned utility estimation
-- Demonstration ranking
-- Evaluation across classification and generation tasks
+Studying how to reduce context length while preserving essential information for LLM inference.
+
+- Context Information Selection
+- Token-level Context Compression
+- Information Preservation and Redundancy Reduction
+- Efficient Long-context Processing
 
 ## 🛠️ Tech Stack
 
@@ -87,7 +89,7 @@ Exploring response-aligned utility signals for improving demonstration ranking a
 
 <div align="center">
 
-**Understanding and Improving In-Context Learning in Large Language Models.**
+**Selecting, Remembering, and Compressing Context for Better Language Models.**
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=100&section=footer" width="100%"/>
 
